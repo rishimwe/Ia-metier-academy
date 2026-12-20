@@ -1,1 +1,1 @@
-# Ia-metier-academy
+Déploiement : cd site && npx vercel --prod
